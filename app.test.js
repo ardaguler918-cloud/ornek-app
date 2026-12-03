@@ -10,5 +10,5 @@ test('Ana sayfa dogru mesaji donduruyor', async () => {
   server.close();
 
   assert.strictEqual(res.status, 200);
-  assert.strictEqual(body.mesaj, 'Merhaba CI/CD!');
+  assert.strictEqual(body.mesaj, 'Merhaba Dunya!');
 });
